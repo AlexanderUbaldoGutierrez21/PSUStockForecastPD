@@ -1,4 +1,4 @@
-# PSUStockForecastGP
+# Stock Price Forecasting with Gaussian Processes
 
 This project implements a Gaussian Process (GP) regression model for stock price forecasting. It uses weekly stock price data to predict future prices with probabilistic uncertainty quantification, providing both point forecasts and 95% credible intervals.
 
